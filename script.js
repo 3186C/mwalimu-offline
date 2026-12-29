@@ -354,9 +354,23 @@ document.addEventListener("DOMContentLoaded", () => {
               </select>
             </label>
 
-            <label>Class
-              <input id="studentClass" required placeholder="Grade 7 or Form 1">
-            </label>
+           <label>Class
+  <select id="studentClass" required>
+    <option value="">Select Class</option>
+    <option>PP1</option>
+    <option>PP2</option>
+    <option>Grade 1</option>
+    <option>Grade 2</option>
+    <option>Grade 3</option>
+    <option>Grade 4</option>
+    <option>Grade 5</option>
+    <option>Grade 6</option>
+    <option>Grade 7</option>
+    <option>Grade 8</option>
+    <option>Grade 9</option>
+    <option>Grade 10</option>
+  </select>
+</label> 
 
             <label>Gender
               <select id="studentGender" required>
