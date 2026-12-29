@@ -1,0 +1,13 @@
+
+{
+  "name": "MWALIMU OFFLINE",
+  "short_name": "MWALIMU",
+  "description": "Complete Offline Teacher Management System",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f7fb",
+  "theme_color": "#123b65",
+  "icons": []
+}

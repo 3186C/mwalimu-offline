@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b65">
+  <meta name="description" content="MWALIMU OFFLINE - Teacher Management System">
+  <title>MWALIMU OFFLINE | Teacher Management System</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">M</div>
+      <div>
+        <h1>MWALIMU OFFLINE</h1>
+        <p>Teacher Management System</p>
+      </div>
+    </div>
+    <div class="system-status">
+      <span class="status-dot"></span>
+      <span id="connectionStatus">Checking connection...</span>
+    </div>
+  </header>
+
+  <div class="app-layout">
+
+    <aside class="sidebar">
+      <h3>MAIN MENU</h3>
+
+      <button class="nav-link active" data-page="dashboard">🏠 Dashboard</button>
+      <button class="nav-link" data-page="students">👨‍🎓 Students</button>
+      <button class="nav-link" data-page="attendance">📋 Attendance</button>
+      <button class="nav-link" data-page="lessons">📚 Lesson Plans</button>
+      <button class="nav-link" data-page="schemes">📝 Schemes of Work</button>
+      <button class="nav-link" data-page="exams">📊 Exams & Marks</button>
+      <button class="nav-link" data-page="reports">📄 Reports</button>
+      <button class="nav-link" data-page="resources">📁 Teaching Resources</button>
+      <button class="nav-link" data-page="settings">⚙️ Settings</button>
+
+      <div class="sidebar-footer">
+        <p>MWALIMU OFFLINE</p>
+        <small>Learning without limits.</small>
+      </div>
+    </aside>
+
+    <main class="main-content">
+
+      <section id="dashboard" class="page active">
+        <div class="welcome">
+          <div>
+            <h2>Welcome to MWALIMU OFFLINE</h2>
+            <p>Your classroom management workspace.</p>
+          </div>
+          <div class="today" id="todayDate"></div>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat-card">
+            <span>👨‍🎓</span>
+            <p>Total Students</p>
+            <h2 id="studentCount">0</h2>
+          </div>
+
+          <div class="stat-card">
+            <span>📚</span>
+            <p>Lesson Plans</p>
+            <h2 id="lessonCount">0</h2>
+          </div>
+
+          <div class="stat-card">
+            <span>📝</span>
+            <p>Schemes of Work</p>
+            <h2 id="schemeCount">0</h2>
+          </div>
+
+          <div class="stat-card">
+            <span>📊</span>
+            <p>Exam Records</p>
+            <h2 id="examCount">0</h2>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel">
+            <h3>Quick Actions</h3>
+            <div class="quick-actions">
+              <button data-go="students">+ Add Student</button>
+              <button data-go="attendance">Take Attendance</button>
+              <button data-go="lessons">Create Lesson Plan</button>
+              <button data-go="exams">Enter Exam Marks</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>System Information</h3>
+            <p>Application: MWALIMU OFFLINE</p>
+            <p>Storage: This device</p>
+            <p>Internet required: No, after setup</p>
+            <p id="storageMessage">Your records will be stored locally.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="students" class="page">
+        <h2>Student Management</h2>
+        <p>Manage your learners and class records.</p>
+        <div id="studentsContent"></div>
+      </section>
+
+      <section id="attendance" class="page">
+        <h2>Student Attendance</h2>
+        <p>Record and manage daily attendance.</p>
+        <div id="attendanceContent"></div>
+      </section>
+
+      <section id="lessons" class="page">
+        <h2>Lesson Planning</h2>
+        <p>Prepare and organise your lessons.</p>
+        <div id="lessonsContent"></div>
+      </section>
+
+      <section id="schemes" class="page">
+        <h2>Schemes of Work</h2>
+        <p>Plan teaching activities by term and week.</p>
+        <div id="schemesContent"></div>
+      </section>
+
+      <section id="exams" class="page">
+        <h2>Exams and Marks</h2>
+        <p>Record assessments and learner performance.</p>
+        <div id="examsContent"></div>
+      </section>
+
+      <section id="reports" class="page">
+        <h2>Reports</h2>
+        <p>Prepare classroom and learner reports.</p>
+        <div id="reportsContent"></div>
+      </section>
+
+      <section id="resources" class="page">
+        <h2>Teaching Resources</h2>
+        <p>Organise your teaching and learning materials.</p>
+        <div id="resourcesContent"></div>
+      </section>
+
+      <section id="settings" class="page">
+        <h2>Settings</h2>
+        <p>Manage your teacher profile and application settings.</p>
+        <div id="settingsContent"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
