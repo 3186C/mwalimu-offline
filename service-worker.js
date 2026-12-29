@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "mwalimu-offline-v1";
+const CACHE_NAME = "mwalimu-offline-v2";
 
 const APP_FILES = [
   "./",
