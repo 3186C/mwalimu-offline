@@ -1,13 +1,15 @@
 
 const CACHE_NAME = "mwalimu-offline-v2";
-
 const APP_FILES = [
   "./",
   "./index.html",
   "./style.css",
   "./script.js",
-  "./manifest.json"
+  "./manifest.json",
+  "./icon-192.png",
+  "./icon-512.png"
 ];
+
 
 self.addEventListener("install", event => {
   event.waitUntil(
