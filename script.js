@@ -2168,4 +2168,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
   console.log("MWALIMU OFFLINE V2 loaded successfully.");
 
-});
+});// Register MWALIMU OFFLINE service worker
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker
+      .register("./service-worker.js")
+      .then(function () {
+        console.log("MWALIMU OFFLINE is ready for offline use.");
+      })
+      .catch(function (error) {
+        console.error("Service worker registration failed:", error);
+      });
+  });
+}
